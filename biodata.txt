@@ -3,6 +3,5 @@ NIM: 2802446913
 Kelas: LD01
 Makanan Kesukaan: 
 - Caviar Wolfgang
-- Chicken Katsu Abusan
 - Arabica Coffee
 - Burger In-n-Out
